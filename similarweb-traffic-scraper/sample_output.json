@@ -1,0 +1,347 @@
+[
+  {
+    "domain": "notion.so",
+    "title": "A shared brain for your team and agents | Notion",
+    "description": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
+    "category": "Computers Electronics and Technology",
+    "global_rank": 12063,
+    "country_rank": 10178,
+    "country_rank_country": "US",
+    "category_rank": 275,
+    "monthly_visits": 4812700,
+    "visits_month": "2026-11",
+    "monthly_visits_history": [
+      {
+        "month": "2026-09",
+        "visits": 13460455
+      },
+      {
+        "month": "2026-10",
+        "visits": 7909753
+      },
+      {
+        "month": "2026-11",
+        "visits": 4812700
+      }
+    ],
+    "bounce_rate": 0.6152,
+    "pages_per_visit": 3.45,
+    "avg_visit_duration_seconds": 296,
+    "top_countries": [
+      {
+        "country_code": "US",
+        "share": 0.2446
+      },
+      {
+        "country_code": "JP",
+        "share": 0.0826
+      },
+      {
+        "country_code": "KR",
+        "share": 0.0738
+      },
+      {
+        "country_code": "GB",
+        "share": 0.0701
+      },
+      {
+        "country_code": "BR",
+        "share": 0.0479
+      }
+    ],
+    "traffic_direct": 0.6715,
+    "traffic_search_organic": 0.1447,
+    "traffic_search_paid": 0,
+    "traffic_social_organic": 0.0321,
+    "traffic_social_paid": 0,
+    "traffic_referrals": 0.1176,
+    "traffic_mail": 0.0262,
+    "traffic_display_ads": 0.0013,
+    "traffic_affiliate": 0.0002,
+    "traffic_ai_chatbots": 0.0064,
+    "top_keywords": [
+      {
+        "keyword": "notion",
+        "monthly_volume": 5736240,
+        "cpc_usd": 1.4,
+        "estimated_value": 79120
+      },
+      {
+        "keyword": "notion login",
+        "monthly_volume": 170710,
+        "cpc_usd": 1.18,
+        "estimated_value": 6740
+      },
+      {
+        "keyword": "notion calendar",
+        "monthly_volume": 111340,
+        "cpc_usd": 2.15,
+        "estimated_value": 5910
+      },
+      {
+        "keyword": "notion.so",
+        "monthly_volume": 6500,
+        "cpc_usd": 1.34,
+        "estimated_value": 2840
+      },
+      {
+        "keyword": "notionnotion",
+        "monthly_volume": 59140,
+        "cpc_usd": 0.24,
+        "estimated_value": 1500
+      }
+    ],
+    "ai_chatbot_visits": 15276,
+    "ai_chatbot_referrals": [
+      {
+        "chatbot": "chatgpt.com",
+        "share_percent": 35.4
+      },
+      {
+        "chatbot": "gemini.google.com",
+        "share_percent": 1.56
+      },
+      {
+        "chatbot": "claude.ai",
+        "share_percent": 1.54
+      }
+    ],
+    "screenshot_url": "https://site-images.similarcdn.com/image?url=notion.so&t=1&s=1&h=fc063f89f3f4c3ef588e5cae98b934dd92e712d95e622cb3f7837837904ebd33",
+    "similarweb_url": "https://www.similarweb.com/website/notion.so/",
+    "snapshot_date": "2026-11-01",
+    "input": "notion.so",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-12T21:13:06Z"
+  },
+  {
+    "domain": "airtable.com",
+    "title": "Airtable: Build Enterprise-ready AI Workflows, Apps & Agents",
+    "description": "500,000+ brands use Airtable to enable real-time collaboration, automate repetitive tasks & manual work, and streamline business processes in minutes. Join them.",
+    "category": "Computers Electronics and Technology",
+    "global_rank": 1740,
+    "country_rank": 824,
+    "country_rank_country": "US",
+    "category_rank": 27,
+    "monthly_visits": 22901774,
+    "visits_month": "2026-11",
+    "monthly_visits_history": [
+      {
+        "month": "2026-09",
+        "visits": 25813226
+      },
+      {
+        "month": "2026-10",
+        "visits": 24917910
+      },
+      {
+        "month": "2026-11",
+        "visits": 22901774
+      }
+    ],
+    "bounce_rate": 0.3343,
+    "pages_per_visit": 7.29,
+    "avg_visit_duration_seconds": 579,
+    "top_countries": [
+      {
+        "country_code": "US",
+        "share": 0.5209
+      },
+      {
+        "country_code": "GB",
+        "share": 0.0541
+      },
+      {
+        "country_code": "FR",
+        "share": 0.0379
+      },
+      {
+        "country_code": "CA",
+        "share": 0.0343
+      },
+      {
+        "country_code": "PH",
+        "share": 0.0295
+      }
+    ],
+    "traffic_direct": 0.7531,
+    "traffic_search_organic": 0.0449,
+    "traffic_search_paid": 0.0039,
+    "traffic_social_organic": 0.048,
+    "traffic_social_paid": 0.0022,
+    "traffic_referrals": 0.0739,
+    "traffic_mail": 0.0626,
+    "traffic_display_ads": 0.0044,
+    "traffic_affiliate": 0.0005,
+    "traffic_ai_chatbots": 0.0065,
+    "top_keywords": [
+      {
+        "keyword": "airtable",
+        "monthly_volume": 347570,
+        "cpc_usd": 5.14,
+        "estimated_value": 249210
+      },
+      {
+        "keyword": "air table",
+        "monthly_volume": 12600,
+        "cpc_usd": 8.88,
+        "estimated_value": 10410
+      },
+      {
+        "keyword": "airtable login",
+        "monthly_volume": 10150,
+        "cpc_usd": 2.52,
+        "estimated_value": 7330
+      },
+      {
+        "keyword": "airtable pricing",
+        "monthly_volume": 7540,
+        "cpc_usd": 8.61,
+        "estimated_value": 6410
+      },
+      {
+        "keyword": "airtable api",
+        "monthly_volume": 2660,
+        "cpc_usd": 3.57,
+        "estimated_value": 4170
+      }
+    ],
+    "ai_chatbot_visits": 134936,
+    "ai_chatbot_referrals": [
+      {
+        "chatbot": "chatgpt.com",
+        "share_percent": 56.5
+      },
+      {
+        "chatbot": "claude.ai",
+        "share_percent": 38.05
+      },
+      {
+        "chatbot": "gemini.google.com",
+        "share_percent": 2.5
+      }
+    ],
+    "screenshot_url": "https://site-images.similarcdn.com/image?url=airtable.com&t=1&s=1&h=fff46306b59d7eb534b68dec95c1e070ae2a375cab8fadb615c5b611e9d850d5",
+    "similarweb_url": "https://www.similarweb.com/website/airtable.com/",
+    "snapshot_date": "2026-11-01",
+    "input": "airtable.com",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-12T21:13:06Z"
+  },
+  {
+    "domain": "monday.com",
+    "title": "The AI Workspace for People & Agents | monday.com",
+    "description": "Get more work done with AI agents that work side by side with your people. Execute, manage, and operate together on one AI Workspace to drive business results.",
+    "category": "Computers Electronics and Technology",
+    "global_rank": 1168,
+    "country_rank": 775,
+    "country_rank_country": "US",
+    "category_rank": 24,
+    "monthly_visits": 33843880,
+    "visits_month": "2026-11",
+    "monthly_visits_history": [
+      {
+        "month": "2026-09",
+        "visits": 37054181
+      },
+      {
+        "month": "2026-10",
+        "visits": 37554914
+      },
+      {
+        "month": "2026-11",
+        "visits": 33843880
+      }
+    ],
+    "bounce_rate": 0.3087,
+    "pages_per_visit": 7.35,
+    "avg_visit_duration_seconds": 574,
+    "top_countries": [
+      {
+        "country_code": "US",
+        "share": 0.3969
+      },
+      {
+        "country_code": "GB",
+        "share": 0.0687
+      },
+      {
+        "country_code": "BR",
+        "share": 0.0584
+      },
+      {
+        "country_code": "AU",
+        "share": 0.0464
+      },
+      {
+        "country_code": "PH",
+        "share": 0.0389
+      }
+    ],
+    "traffic_direct": 0.7743,
+    "traffic_search_organic": 0.0469,
+    "traffic_search_paid": 0.0124,
+    "traffic_social_organic": 0.0428,
+    "traffic_social_paid": 0.0055,
+    "traffic_referrals": 0.041,
+    "traffic_mail": 0.0647,
+    "traffic_display_ads": 0.0054,
+    "traffic_affiliate": 0.0024,
+    "traffic_ai_chatbots": 0.0047,
+    "top_keywords": [
+      {
+        "keyword": "monday",
+        "monthly_volume": 313460,
+        "cpc_usd": 2.32,
+        "estimated_value": 142900
+      },
+      {
+        "keyword": "monday com",
+        "monthly_volume": 98000,
+        "cpc_usd": 9.76,
+        "estimated_value": 45700
+      },
+      {
+        "keyword": "clickup",
+        "monthly_volume": 915550,
+        "cpc_usd": 1.28,
+        "estimated_value": 17890
+      },
+      {
+        "keyword": "notion",
+        "monthly_volume": 5736240,
+        "cpc_usd": 1.4,
+        "estimated_value": 14200
+      },
+      {
+        "keyword": "asana",
+        "monthly_volume": 624150,
+        "cpc_usd": 4.11,
+        "estimated_value": 12520
+      }
+    ],
+    "ai_chatbot_visits": 111249,
+    "ai_chatbot_referrals": [
+      {
+        "chatbot": "chatgpt.com",
+        "share_percent": 77.69
+      },
+      {
+        "chatbot": "claude.ai",
+        "share_percent": 1.03
+      },
+      {
+        "chatbot": "gemini.google.com",
+        "share_percent": 0.93
+      }
+    ],
+    "screenshot_url": "https://site-images.similarcdn.com/image?url=monday.com&t=1&s=1&h=0338c07aa1c8b7f9f30d07a48ebf8a2d5f278c7e50df6c8496a339d34c02743f",
+    "similarweb_url": "https://www.similarweb.com/website/monday.com/",
+    "snapshot_date": "2026-11-01",
+    "input": "monday.com",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-12T21:13:06Z"
+  }
+]

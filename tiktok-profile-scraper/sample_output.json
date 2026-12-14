@@ -1,0 +1,372 @@
+[
+  {
+    "username": "nasa",
+    "nickname": "NASA",
+    "bio": "Making the seemingly impossible, possible.✨",
+    "bio_link": "https://go.nasa.gov/RomanPixels",
+    "bio_emails": [],
+    "is_verified": true,
+    "is_private": false,
+    "is_organization": true,
+    "is_business_account": false,
+    "business_category": null,
+    "is_tiktok_shop_seller": false,
+    "followers_count": 2661447,
+    "following_count": 23,
+    "likes_count": 13248191,
+    "videos_count": 74,
+    "friends_count": 17,
+    "avg_likes_per_video": 179029.6,
+    "followers_to_following": 115715.09,
+    "videos_analyzed": 10,
+    "avg_video_views": 1125570,
+    "median_video_views": 603450,
+    "views_to_followers": 0.423,
+    "last_video_at": "2026-12-14T15:14:32Z",
+    "videos_per_week": 2,
+    "latest_videos": [
+      {
+        "id": "7665075736742530317",
+        "url": "https://www.tiktok.com/@nasa/video/7665075736742530317",
+        "description": "Something big just landed on TikTok.",
+        "views": 3300000,
+        "posted_at": "2026-07-21T20:08:37Z",
+        "is_pinned": true
+      },
+      {
+        "id": "7719178386123312398",
+        "url": "https://www.tiktok.com/@nasa/video/7719178386123312398",
+        "description": "2026 is one for the history books 🥹💫 #NASA #2026recap #yearinreview",
+        "views": 54400,
+        "posted_at": "2026-12-14T15:14:32Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7718139637323058445",
+        "url": "https://www.tiktok.com/@nasa/video/7718139637323058445",
+        "description": "Another huge week of discovery and progress at @NASA!    🌌 NASA’s Nancy Grace Roman telescope reveals its first images 🇮🇹 NASA and Italy team up on a lunar habitat 🚀 Artemis III short stack targets a Dec. 28 rollout   Here’s your NASA Minute!",
+        "views": 520100,
+        "posted_at": "2026-12-11T20:03:39Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7716662698146073886",
+        "url": "https://www.tiktok.com/@nasa/video/7716662698146073886",
+        "description": "A new era of space exploration begins. Meet the universe through the eyes of our Nancy Grace Roman Space Telescope. Roman’s FIRST images are officially here, revealing our universe in extraordinary detail and on an incredible scale… and this is only the beginning of what Roman will bring.✨ Swipe through to witness history: 1. Carina Nebula Complex: A billion-pixel image captured in just nine hours. 2. Large Magellanic Cloud: Millions of stars in a neighboring galaxy. 3. Coronagraph: Blocking starlight to pave the way for detecting distant planets. 4. Fornax A & NGC 1317: Two galaxies with a complicated cosmic history. 5. Abell 3128: Hundreds of thousands of galaxies in a single image. 6. Milky Way Center: 300 million stars captured in less than 24 hours. 7. Orion Nebula: Captured in just 11 hours, an observation that would take other telescopes weeks. Claim your own little corner of the universe by adopting a pixel at go.nasa.gov/RomanPixels or the link in our bio! #nasa #romanspacetelescope #space #astronomy",
+        "views": 4700000,
+        "posted_at": "2026-12-07T20:32:22Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7715524278552235278",
+        "url": "https://www.tiktok.com/@nasa/video/7715524278552235278",
+        "description": "Spacecraft are on the move this week at NASA 🚀   🛰️ Cygnus delivers nearly 11,000 pounds of supplies and science to the ISS 🪐 Europa Clipper swings past Earth on its way to Jupiter 🔭 Roman’s first images arrive Monday   Here’s your NASA Minute!",
+        "views": 1400000,
+        "posted_at": "2026-12-04T18:54:43Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7710449624397450509",
+        "url": "https://www.tiktok.com/@nasa/video/7710449624397450509",
+        "description": "Your name could be going to Saturn’s moon Titan! 🪐 In 2028, NASA’s Dragonfly mission will launch to explore Titan, and you can send your name along for the ride! Sign up to have your name placed on a chip aboard Dragonfly and get your own personalized boarding pass. 🎟️ Get yours here:  my.nasa.gov/specialevents/s/send-your-name-with-dragonfly",
+        "views": 1700000,
+        "posted_at": "2026-11-21T02:42:28Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7710369465740872974",
+        "url": "https://www.tiktok.com/@nasa/video/7710369465740872974",
+        "description": "Another week of exploration, partnership, and discovery at NASA!   📡 Voyager 1 reaches one light-day from Earth 🇯🇵 NASA Administrator Jared Isaacman visits Japan and JAXA 🧪 ISS research heads home to advance medicine and future missions   Here’s your NASA Minute!",
+        "views": 765400,
+        "posted_at": "2026-11-20T21:31:25Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7709957996436131086",
+        "url": "https://www.tiktok.com/@nasa/video/7709957996436131086",
+        "description": "Voyager 1 is a light-day from Earth. Let’s rewind a few billion miles! ✨ From the NASA archives, see what it was like to get our first close-up views of Uranus and Neptune. Next year marks 50 years since the twin Voyagers launched. There’s more of their story to tell.",
+        "views": 578600,
+        "posted_at": "2026-11-19T18:54:42Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7708867568920038669",
+        "url": "https://www.tiktok.com/@nasa/video/7708867568920038669",
+        "description": "Could you be a NASA astronaut? 👀 Our astronaut candidates clear up a few myths about who can apply. Applications are open through Dec. 3. Link in bio. 🚀",
+        "views": 628300,
+        "posted_at": "2026-11-16T20:23:17Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7707774305056083213",
+        "url": "https://www.tiktok.com/@nasa/video/7707774305056083213",
+        "description": "From MAX POWER to Mars, it was a week to remember at NASA!   🇺🇸 MAX POWER takes over KSC 🌕 New Moon Base awards ✈️ X-70 Fractal unveiled 🧑‍🚀 Astronaut recruitment opened 🔴CHAPEA Mars simulation concludes 🛰️ ESCAPADE sets off to Mars   Here’s your NASA Minute!",
+        "views": 484700,
+        "posted_at": "2026-11-13T21:40:52Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7706264639297850637",
+        "url": "https://www.tiktok.com/@nasa/video/7706264639297850637",
+        "description": "This is what American ambition looks like. 🇺🇸🚀",
+        "views": 424200,
+        "posted_at": "2026-11-09T20:02:36Z",
+        "is_pinned": false
+      }
+    ],
+    "language": "en",
+    "account_created_at": "2026-07-20T15:55:49Z",
+    "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/e5143212a59c09a008bf50f487d54d1f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=34cd6946&x-expires=1797454800&x-signature=xbcZ5YkTRFSWvDU%2BpiBAoyU2cVE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "profile_url": "https://www.tiktok.com/@nasa",
+    "tiktok_id": "7664638705177150477",
+    "sec_uid": "MS4wLjABAAAAU9BRVzC8oCaegVnia8IbqWhPb_-dbU7s00Y3wS1_Nx8g5RUaYvyXrpejgjdxTwd6",
+    "input": "nasa",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-14T21:11:02Z"
+  },
+  {
+    "username": "natgeo",
+    "nickname": "National Geographic",
+    "bio": "Step into wonder and find your inner explorer with National Geographic 🌎",
+    "bio_link": "https://spr.ly/natgeotiktok",
+    "bio_emails": [],
+    "is_verified": true,
+    "is_private": false,
+    "is_organization": true,
+    "is_business_account": true,
+    "business_category": "Shopping & Retail",
+    "is_tiktok_shop_seller": true,
+    "followers_count": 9728109,
+    "following_count": 62,
+    "likes_count": 56788227,
+    "videos_count": 1639,
+    "friends_count": 59,
+    "avg_likes_per_video": 34648.1,
+    "followers_to_following": 156904.98,
+    "videos_analyzed": 9,
+    "avg_video_views": 31647.4,
+    "median_video_views": 14900,
+    "views_to_followers": 0.00325,
+    "last_video_at": "2026-12-14T15:39:28Z",
+    "videos_per_week": 12.49,
+    "latest_videos": [
+      {
+        "id": "7683891628230315295",
+        "url": "https://www.tiktok.com/@natgeo/video/7683891628230315295",
+        "description": "Presented by @ROLEX. Welcome to Africa 🌍 Africa Earth's Wild Home takes you deep into the heart of our wildest continent, bringing you closer to its animals, landscapes, and the people watching over it than ever before. Through its partnership with the National Geographic Society and as part of its Perpetual Planet Initiative, #Rolex supports expeditions exploring and protecting remarkable places around the world, a selection of which are featured in Africa Earth’s Wild Home. #PerpetualPlanet Africa Earth's Wild Home, narrated by Wunmi Mosaku, premieres Friday, October 2 at 8/7c on National Geographic. Streaming next day on @Disney+ and @hulu.",
+        "views": 236400,
+        "posted_at": "2026-09-10T13:03:53Z",
+        "is_pinned": true
+      },
+      {
+        "id": "7719184815068548382",
+        "url": "https://www.tiktok.com/@natgeo/video/7719184815068548382",
+        "description": "Paid content for Gilead Sciences. Atlanta, Georgia, is making real progress against the HIV epidemic, but it still has one of the highest rates of HIV in the United States. Local leaders, educators, and creators are responding by bringing the conversation about sexual health and HIV prevention tools into communities. These advocates are destigmatizing these conversations and helping address public health imbalances by providing education and resources tailored to reach the people who need them the most.  Learn more about how community engagement is at the forefront of HIV prevention in Atlanta at the 🔗 in bio.",
+        "views": 1356,
+        "posted_at": "2026-12-14T15:39:28Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7718880084723125517",
+        "url": "https://www.tiktok.com/@natgeo/video/7718880084723125517",
+        "description": "The sound of crashing waves and a beautiful ocean view—does it get any more relaxing than this? Ocean with David Attenborough is now streaming on @Disney+ and @hulu.",
+        "views": 14900,
+        "posted_at": "2026-12-13T19:56:58Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7718464893304737038",
+        "url": "https://www.tiktok.com/@natgeo/video/7718464893304737038",
+        "description": "The stunning detail of the nearby Orion Nebula, the nearest massive star-forming region to Earth, features in the first images from NASA’s Nancy Grace Roman Space Telescope. With a primary mirror that originated in a spy satellite for the National Reconnaissance Office, Roman has a field of view 100 times that of Hubble and can capture the cosmos on an immense scale and in intricate detail. And this is only the beginning: In the coming years, astronomers will use Roman’s observations to search for distant planets and investigate the invisible forces that shape our cosmos.  See what NASA’s newest space telescope is revealing about our universe at the 🔗 in bio.",
+        "views": 104200,
+        "posted_at": "2026-12-12T17:05:49Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7718423533315017998",
+        "url": "https://www.tiktok.com/@natgeo/video/7718423533315017998",
+        "description": "Using ancient dinosaur bones and skin, experts were able to piece together the identity of this mysterious fossil. #DrainTheOceans is now streaming on @Disney+ and @hulu.",
+        "views": 96900,
+        "posted_at": "2026-12-12T14:25:19Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7718175416917200141",
+        "url": "https://www.tiktok.com/@natgeo/video/7718175416917200141",
+        "description": "Even the God of Thunder can benefit from a little human science. Don’t miss Marvel Studios’ Avengers: Doomsday, only in theaters December 18, and stream Limitless with Chris Hemsworth on @Disney+.",
+        "views": 4754,
+        "posted_at": "2026-12-11T22:22:30Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7718110094499663118",
+        "url": "https://www.tiktok.com/@natgeo/video/7718110094499663118",
+        "description": "For his Picture of the Year 2026, National Geographic Explorer and photographer Kiliii Yüyan endured the coldest temperatures of any of his fellow photographers as he dived into the freezing 28.4°F (-2°C) waters of Greenland’s Ammassalik Fjord to photographer a juvenile Greenland shark. These so-called zombie sharks can live up to 500 years, making them the planet’s longest-lived vertebrates. Yüyan estimated that this one—which showed no interest in Yüyan or his dive partner, Philipp Oppermann, as it swam by—was likely born around the time of the American Civil War. See more Pictures of the Year and discover the stories behind them at the 🔗 in bio.",
+        "views": 25500,
+        "posted_at": "2026-12-11T18:09:01Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7718005413203102990",
+        "url": "https://www.tiktok.com/@natgeo/video/7718005413203102990",
+        "description": "For her Picture of the Year 2026, National Geographic photographer Chantal Pinzi traveled to Morocco to photograph an all-female brigade of tbourida riders. Pinzi has spent years photographing this centuries-old equestrian tradition, gaining the trust of several of Morocco’s few all-female troupes along the way. Prior to one troupe's performance, she tried to attach a GoPro to a rider to capture a charge from within, but the horse's boisterousness proved to be an unexpected challenge.    See all 25 of our Pictures of the Year 2026 and discover the stories behind them at the 🔗 in bio.",
+        "views": 4589,
+        "posted_at": "2026-12-11T11:22:48Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7717817187301330206",
+        "url": "https://www.tiktok.com/@natgeo/video/7717817187301330206",
+        "description": "For his Picture of the Year 2026, Nat Geo photographer Marcus Westberg photographed a pregnant pangolin being weighed by caretakers from the Tikki Hywood Foundation in Zimbabwe. While there, he also filmed one foraging for food. Pangolins are one of the world’s most trafficked wild mammals, and caretakers at the Tikki Hywood Foundation have found that the only way to feed a rescued pangolin reliably is to facilitate natural foraging, with minders often showing juveniles where to forage. See more of National Geographic’s Pictures of the Year 2026 and discover the stories behind them at the 🔗 in bio.",
+        "views": 22800,
+        "posted_at": "2026-12-10T23:12:23Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7717398007401991455",
+        "url": "https://www.tiktok.com/@natgeo/video/7717398007401991455",
+        "description": "Keys, bottle caps, and even buried treasure—there's always something new to find and endless fun to be had with the National Geographic Metal Detector Starter Kit. 🪎 Available now on Amazon at the 🔗 in bio.",
+        "views": 9828,
+        "posted_at": "2026-12-09T20:05:45Z",
+        "is_pinned": false
+      }
+    ],
+    "language": "en",
+    "account_created_at": "2020-01-10T16:08:37Z",
+    "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/324924e171e481040a1ea202962f6e07~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=2c76457b&x-expires=1797454800&x-signature=jUt7FbFQEILB8eOWJwKnpuhozGo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "profile_url": "https://www.tiktok.com/@natgeo",
+    "tiktok_id": "6780344874811442181",
+    "sec_uid": "MS4wLjABAAAAEf96k3JW8-3eOhgzgQswlFF6ZDnn1dzqWWorJjwDsiNZymqTtvOcFhp_RiYYST6s",
+    "input": "natgeo",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-14T21:10:58Z"
+  },
+  {
+    "username": "duolingo",
+    "nickname": "Duolingo",
+    "bio": "let your streak keep you warm this winter 🔥",
+    "bio_link": "https://Duolingo.com",
+    "bio_emails": [],
+    "is_verified": true,
+    "is_private": false,
+    "is_organization": true,
+    "is_business_account": true,
+    "business_category": "Shopping & Retail",
+    "is_tiktok_shop_seller": false,
+    "followers_count": 18716721,
+    "following_count": 318,
+    "likes_count": 522501740,
+    "videos_count": 1140,
+    "friends_count": 248,
+    "avg_likes_per_video": 458334.9,
+    "followers_to_following": 58857.61,
+    "videos_analyzed": 10,
+    "avg_video_views": 845580,
+    "median_video_views": 281650,
+    "views_to_followers": 0.0452,
+    "last_video_at": "2026-12-14T20:20:02Z",
+    "videos_per_week": 5.35,
+    "latest_videos": [
+      {
+        "id": "7514320905909194030",
+        "url": "https://www.tiktok.com/@duolingo/video/7514320905909194030",
+        "description": "Rook-ies welcome!♟️ Chess lessons are here on iOS! #duolingo",
+        "views": 4200000,
+        "posted_at": "2025-06-10T14:02:53Z",
+        "is_pinned": true
+      },
+      {
+        "id": "7719257115252018463",
+        "url": "https://www.tiktok.com/@duolingo/video/7719257115252018463",
+        "description": "call me doctor duo. #duosday  See Marvel Studios’ #AvengersDoomsday, in theaters December 18. @Marvel Entertainment 🎨: @brerbo",
+        "views": 34500,
+        "posted_at": "2026-12-14T20:20:02Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7718096286771154207",
+        "url": "https://www.tiktok.com/@duolingo/video/7718096286771154207",
+        "description": "eddy missing las calles rn 💔",
+        "views": 110400,
+        "posted_at": "2026-12-11T17:15:26Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7717721277259205901",
+        "url": "https://www.tiktok.com/@duolingo/video/7717721277259205901",
+        "description": "these holiday suits are contagious",
+        "views": 221800,
+        "posted_at": "2026-12-10T17:00:12Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7717007249297640718",
+        "url": "https://www.tiktok.com/@duolingo/video/7717007249297640718",
+        "description": "dressing to impress with my winter suits 🎶 audio by @djfunkyehh",
+        "views": 189200,
+        "posted_at": "2026-12-08T18:49:24Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7716667517984345358",
+        "url": "https://www.tiktok.com/@duolingo/video/7716667517984345358",
+        "description": "it’s not a very “bonsoir” for junior",
+        "views": 202100,
+        "posted_at": "2026-12-07T20:51:05Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7715527998023208206",
+        "url": "https://www.tiktok.com/@duolingo/video/7715527998023208206",
+        "description": "y’all are just pawns in oscar’s game♟️",
+        "views": 589000,
+        "posted_at": "2026-12-04T19:09:09Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7715224065912458510",
+        "url": "https://www.tiktok.com/@duolingo/video/7715224065912458510",
+        "description": "chuss chuss chuss",
+        "views": 367300,
+        "posted_at": "2026-12-03T23:29:45Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7715188932283059486",
+        "url": "https://www.tiktok.com/@duolingo/video/7715188932283059486",
+        "description": "in da classroom monday thru tsundere 🎨: @leah",
+        "views": 3800000,
+        "posted_at": "2026-12-03T21:13:25Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7714815719669550350",
+        "url": "https://www.tiktok.com/@duolingo/video/7714815719669550350",
+        "description": "all i want for navidad is you",
+        "views": 341500,
+        "posted_at": "2026-12-02T21:05:09Z",
+        "is_pinned": false
+      },
+      {
+        "id": "7714415587677457678",
+        "url": "https://www.tiktok.com/@duolingo/video/7714415587677457678",
+        "description": "“procrastinate” actually means do ur lesson rn  inspo: @rog_art  🎨: @leah",
+        "views": 2600000,
+        "posted_at": "2026-12-01T19:12:26Z",
+        "is_pinned": false
+      }
+    ],
+    "language": "en",
+    "account_created_at": "2021-01-14T19:49:33Z",
+    "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/6c803043fe704254011489ea2bdc00e3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=db3ad606&x-expires=1797454800&x-signature=MF1j3ZIs4ZlBrGWHmfAVoXtijh4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "profile_url": "https://www.tiktok.com/@duolingo",
+    "tiktok_id": "6917704832925746181",
+    "sec_uid": "MS4wLjABAAAAxzJGbseZk0TDBgT88nlMt8s4rjFp-Um-B7X545vT-MaVZiZEWVyKmaVwqxntcGgn",
+    "input": "duolingo",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-14T21:11:03Z"
+  }
+]

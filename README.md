@@ -25,6 +25,7 @@ scrapers on Apify. Each one calls the Actor through the official
 | E-commerce | [Amazon Best Sellers Scraper](amazon-bestsellers-scraper/) | The top 100 of any Amazon.com Best Sellers or Hot New Releases list, with price, rating and reviews. | $5 per 1,000 products | [Open](https://apify.com/tablewise/amazon-bestsellers-scraper) |
 | E-commerce | [AliExpress Search Scraper](aliexpress-search-scraper/) | AliExpress search results for any keyword: price, discount, rating, units sold and shipping flags. | $5 per 1,000 products | [Open](https://apify.com/tablewise/aliexpress-search-scraper) |
 | E-commerce | [Lazada Scraper](lazada-scraper/) | Lazada products from a keyword, category or shop in six countries (Singapore, Malaysia, Thailand, the Philippines, Indonesia and Vietnam): price, discount, units sold, rating and seller. | $3 per 1,000 products | [Open](https://apify.com/tablewise/lazada-scraper) |
+| E-commerce | [TikTok Shop Scraper](tiktok-shop-scraper/) | TikTok Shop products (US store) from keywords or store, category and product links: price, discount, units sold, rating, shop and sales since your last run. | $3 per 1,000 products | [Open](https://apify.com/tablewise/tiktok-shop-scraper) |
 
 All of them are pay per result: you pay for the rows you get, plus $0.0005
 per run, and nothing for empty or failed results. New Apify accounts get

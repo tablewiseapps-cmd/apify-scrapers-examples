@@ -52,5 +52,6 @@ get only what is new. No Threads account or API key.
 | `image_urls`, `video_urls`, `links`, `mentions` | what the reply contains |
 | `status` | `ok` (the only charged rows), or why a link gave no replies (`status_message`) |
 
-`sample_output.json` has real rows from a run of this example. The Actor
+`sample_output.json` has real rows from a run of this example, with the names of
+the people who replied replaced. The Actor
 page lists every input option and output field.

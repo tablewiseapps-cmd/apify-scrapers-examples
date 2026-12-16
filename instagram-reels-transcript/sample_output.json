@@ -1,0 +1,250 @@
+[
+  {
+    "url": "https://www.instagram.com/reel/DgtGBJeuvBe/",
+    "shortcode": "DgtGBJeuvBe",
+    "author_username": "ted",
+    "author_full_name": "TED Talks",
+    "author_id": "374099",
+    "author_verified": true,
+    "coauthors": [
+      "tedcountdown"
+    ],
+    "caption": "Can we power the whole world with the sun? 5-year-old Masai has some burning questions for environmentalist Bill McKibben, as they explore the benefits of solar energy on the latest episode of Actually Possible. Visit the link in @TED’s bio to watch the full conversation.",
+    "hashtags": [],
+    "mentions": [
+      "ted"
+    ],
+    "posted_at": "2026-12-08T22:38:32Z",
+    "likes": 1347,
+    "comments": 34,
+    "views": null,
+    "is_pinned": null,
+    "duration_seconds": 52.3,
+    "audio_type": "original",
+    "music_title": null,
+    "music_artist": null,
+    "thumbnail_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/952323769_29972162172474210_2420269993046201923_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8vBtI9V7Zc8Q7kNvwEpXrCQ&_nc_oc=Ado-MTLyLd9hhm7kXES3ahIYAW6vjJKTnyp21SVzm-15O_5t7_e2aY_Gy_19J5kAq74&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=xfMAWkVKhtwCoVm8S3khqQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXI3QNSIBC8a6l1KbMn4HBsVkYTHwvzqDzw0Mn3zQejig&oe=6B279F8F",
+    "language": "English",
+    "language_code": "en",
+    "word_count": 162,
+    "hook": "Do you ever notice when the sun comes out from behind a cloud and it gets warmer all of a sudden?",
+    "transcript": "Do you ever notice when the sun comes out from behind a cloud and it gets warmer all of a sudden? No. Sometime you might. Do you have a flashlight at home? Yeah, it's purple. Do you have to put batteries in the flashlight to make it work? I've never had it happen before. Do you know what a battery is? Have you ever seen one? Yeah. What do you put them in? Electric things. Exactly right. That's what we do with sunlight. Why do we not power everything with solar panels? It's a good question. One, because we're used to doing it the old-fashioned way with gas and oil and things. And two, because some very rich and powerful people want us to keep doing it the old-fashioned way because it makes money for them. Can we power the whole world with that? We could. If we were smart, we would get around to doing it as fast as we can.",
+    "transcript_en": "Do you ever notice when the sun comes out from behind a cloud and it gets warmer all of a sudden? No. Sometime you might. Do you have a flashlight at home? Yeah, it's purple. Do you have to put batteries in the flashlight to make it work? I've never had it happen before. Do you know what a battery is? Have you ever seen one? Yeah. What do you put them in? Electric things. Exactly right. That's what we do with sunlight. Why do we not power everything with solar panels? It's a good question. One, because we're used to doing it the old-fashioned way with gas and oil and things. And two, because some very rich and powerful people want us to keep doing it the old-fashioned way because it makes money for them. Can we power the whole world with that? We could. If we were smart, we would get around to doing it as fast as we can.",
+    "segments": [
+      {
+        "start": 0,
+        "end": 5.1,
+        "text": "Do you ever notice when the sun comes out from behind a cloud and it gets warmer all of a sudden?"
+      },
+      {
+        "start": 5.58,
+        "end": 5.94,
+        "text": "No."
+      },
+      {
+        "start": 6.94,
+        "end": 7.82,
+        "text": "Sometime you might."
+      },
+      {
+        "start": 8.5,
+        "end": 9.74,
+        "text": "Do you have a flashlight at home?"
+      },
+      {
+        "start": 10.08,
+        "end": 11.7,
+        "text": "Yeah, it's purple."
+      },
+      {
+        "start": 11.94,
+        "end": 14.42,
+        "text": "Do you have to put batteries in the flashlight to make it work?"
+      },
+      {
+        "start": 14.68,
+        "end": 16.66,
+        "text": "I've never had it happen before."
+      },
+      {
+        "start": 16.72,
+        "end": 18.52,
+        "text": "Do you know what a battery is? Have you ever seen one?"
+      },
+      {
+        "start": 18.86,
+        "end": 19.26,
+        "text": "Yeah."
+      },
+      {
+        "start": 19.48,
+        "end": 20.2,
+        "text": "What do you put them in?"
+      },
+      {
+        "start": 20.7,
+        "end": 21.8,
+        "text": "Electric things."
+      },
+      {
+        "start": 22.02,
+        "end": 23.86,
+        "text": "Exactly right. That's what we do with sunlight."
+      },
+      {
+        "start": 24.42,
+        "end": 27.24,
+        "text": "Why do we not power everything with solar panels?"
+      },
+      {
+        "start": 27.44,
+        "end": 28.58,
+        "text": "It's a good question."
+      },
+      {
+        "start": 28.58,
+        "end": 36.56,
+        "text": "One, because we're used to doing it the old-fashioned way with gas and oil and things."
+      },
+      {
+        "start": 37.08,
+        "end": 44.1,
+        "text": "And two, because some very rich and powerful people want us to keep doing it the old-fashioned way because it makes money for them."
+      },
+      {
+        "start": 44.16,
+        "end": 46.44,
+        "text": "Can we power the whole world with that?"
+      },
+      {
+        "start": 46.9,
+        "end": 52.08,
+        "text": "We could. If we were smart, we would get around to doing it as fast as we can."
+      }
+    ],
+    "srt": "1\n00:00:00,000 --> 00:00:05,100\nDo you ever notice when the sun comes out from behind a cloud and it gets warmer all of a sudden?\n\n2\n00:00:05,580 --> 00:00:05,940\nNo.\n\n3\n00:00:06,940 --> 00:00:07,820\nSometime you might.\n\n4\n00:00:08,500 --> 00:00:09,740\nDo you have a flashlight at home?\n\n5\n00:00:10,080 --> 00:00:11,700\nYeah, it's purple.\n\n6\n00:00:11,940 --> 00:00:14,420\nDo you have to put batteries in the flashlight to make it work?\n\n7\n00:00:14,680 --> 00:00:16,660\nI've never had it happen before.\n\n8\n00:00:16,720 --> 00:00:18,520\nDo you know what a battery is? Have you ever seen one?\n\n9\n00:00:18,860 --> 00:00:19,260\nYeah.\n\n10\n00:00:19,480 --> 00:00:20,200\nWhat do you put them in?\n\n11\n00:00:20,700 --> 00:00:21,800\nElectric things.\n\n12\n00:00:22,020 --> 00:00:23,860\nExactly right. That's what we do with sunlight.\n\n13\n00:00:24,420 --> 00:00:27,240\nWhy do we not power everything with solar panels?\n\n14\n00:00:27,440 --> 00:00:28,580\nIt's a good question.\n\n15\n00:00:28,580 --> 00:00:36,560\nOne, because we're used to doing it the old-fashioned way with gas and oil and things.\n\n16\n00:00:37,080 --> 00:00:44,100\nAnd two, because some very rich and powerful people want us to keep doing it the old-fashioned way because it makes money for them.\n\n17\n00:00:44,160 --> 00:00:46,440\nCan we power the whole world with that?\n\n18\n00:00:46,900 --> 00:00:52,080\nWe could. If we were smart, we would get around to doing it as fast as we can.\n",
+    "input": "https://www.instagram.com/reel/DgtGBJeuvBe/",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-15T21:48:30Z"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DgyFkEbqDst/",
+    "shortcode": "DgyFkEbqDst",
+    "author_username": "infobae",
+    "author_full_name": "Infobae",
+    "author_id": "248837853",
+    "author_verified": true,
+    "coauthors": [
+      "jessrivas.nutricion",
+      "infobaealatarde",
+      "infobaeenvivo"
+    ],
+    "caption": "¿PROTEÍNA EN TODO?\n\nLa nutricionista Jessica Rivas cuestionó la tendencia de incorporar proteínas en cada vez más alimentos y reflexionó sobre su consumo.\n\nMirá el programa completo en nuestro canal de YouTube.",
+    "hashtags": [],
+    "mentions": [],
+    "posted_at": "2026-12-10T21:10:55Z",
+    "likes": 1905,
+    "comments": 156,
+    "views": null,
+    "is_pinned": null,
+    "duration_seconds": 55.4,
+    "audio_type": "original",
+    "music_title": null,
+    "music_artist": null,
+    "thumbnail_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958163437_2382742329183263_4129816591484204238_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=UGybE80EP0AQ7kNvwF0Q14u&_nc_oc=Ado4yKnR6Oi47IXqIBh5uDMQ7zN-AvOr9XzUiTYEDKC7OWVvAwFQq1u2RjLs3FK15qo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=ivc95uqh82Vfc_fM7M4o9Q&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWpzIARZgr5SXV9BcVB-i00RzGJhTLQHagFh5bIcAugDw&oe=6B27792D",
+    "language": "Spanish",
+    "language_code": "es",
+    "word_count": 180,
+    "hook": "Se le pone proteína hasta el dentífrico, no hace tanta falta. Se están haciendo cada vez más investigaciones, porque en principio, como decían,",
+    "transcript": "Se le pone proteína hasta el dentífrico, no hace tanta falta. Se están haciendo cada vez más investigaciones, porque en principio, como decían, bueno, mucha proteína, 1.6... No. En personas, seres humanos mortales, no deportistas, con 1.4 gramos de proteína por kilogramo de peso, 1.3, 1.4, estamos bárbaros, estamos súper bien. Para bajar grasa, lo que más tenemos que tener en cuenta es justamente los alimentos fuente de grasa, mantenerlos un poquito más abajo. Le tenemos mucho miedo al carbohidrato. Y la realidad es que un gramo de carbohidrato y un gramo de proteína tienen cuatro calorías, es lo mismo. Además sí comes mucha proteína, pero sin hidratos no construís músculo, ¿no? No construís masa muscular. Ese músculo va a ir a generar energía. Entonces va a ir a ocupar el lugar del hidrato. Entonces vos decís, estoy consumiendo prote, estoy entrenando, estoy comiendo bien, estoy comiendo, no sé, carne, huevo, legumbres. Y no, y te sale un poco al revés el tema. Entonces, bueno, por eso es importante seguir un plan de alimentación que sea personalizado para cada uno.",
+    "transcript_en": "You can add protein up to the toothpaste, it’s not that necessary. More and more research is being done, because initially, as they said, a lot of protein, 1.6… No. In people, mortal humans, not athletes, with 1.4 grams of protein per kilogram of weight, 1.3, 1.4, we’re fine, we’re doing great. To lose fat, the thing we have to pay the most attention to is precisely the foods that are sources of fat, keeping them a little lower. We are very afraid of carbohydrates. And the reality is that one gram of carbohydrate and one gram of protein both have four calories, it’s the same. Also, if you eat a lot of protein but no carbs you don’t build muscle, right? You don’t build muscle mass. That muscle will go to generate energy. So it will take the place of the carbs. Then you think, I’m consuming protein, I’m training, I’m eating well, I’m eating, I don’t know, meat, eggs, legumes. And no, the thing ends up a bit backwards. So, that’s why it’s important to follow a nutrition plan that is personalized for each person.",
+    "segments": [
+      {
+        "start": 0,
+        "end": 3.6,
+        "text": "Se le pone proteína hasta el dentífrico, no hace tanta falta."
+      },
+      {
+        "start": 3.78,
+        "end": 7.38,
+        "text": "Se están haciendo cada vez más investigaciones, porque en principio, como decían,"
+      },
+      {
+        "start": 7.48,
+        "end": 9.96,
+        "text": "bueno, mucha proteína, 1.6... No."
+      },
+      {
+        "start": 10.54,
+        "end": 14.2,
+        "text": "En personas, seres humanos mortales, no deportistas,"
+      },
+      {
+        "start": 14.3,
+        "end": 20.42,
+        "text": "con 1.4 gramos de proteína por kilogramo de peso, 1.3, 1.4, estamos bárbaros, estamos súper bien."
+      },
+      {
+        "start": 20.6,
+        "end": 25.46,
+        "text": "Para bajar grasa, lo que más tenemos que tener en cuenta es justamente los alimentos fuente de grasa,"
+      },
+      {
+        "start": 25.56,
+        "end": 27.1,
+        "text": "mantenerlos un poquito más abajo."
+      },
+      {
+        "start": 27.1,
+        "end": 28.8,
+        "text": "Le tenemos mucho miedo al carbohidrato."
+      },
+      {
+        "start": 29.02,
+        "end": 33.74,
+        "text": "Y la realidad es que un gramo de carbohidrato y un gramo de proteína tienen cuatro calorías, es lo mismo."
+      },
+      {
+        "start": 33.86,
+        "end": 36.42,
+        "text": "Además sí comes mucha proteína, pero sin hidratos no construís músculo, ¿no?"
+      },
+      {
+        "start": 36.42,
+        "end": 37.58,
+        "text": "No construís masa muscular."
+      },
+      {
+        "start": 37.8,
+        "end": 39.74,
+        "text": "Ese músculo va a ir a generar energía."
+      },
+      {
+        "start": 39.98,
+        "end": 41.32,
+        "text": "Entonces va a ir a ocupar el lugar del hidrato."
+      },
+      {
+        "start": 41.46,
+        "end": 47.14,
+        "text": "Entonces vos decís, estoy consumiendo prote, estoy entrenando, estoy comiendo bien, estoy comiendo, no sé, carne, huevo, legumbres."
+      },
+      {
+        "start": 47.24,
+        "end": 49.66,
+        "text": "Y no, y te sale un poco al revés el tema."
+      },
+      {
+        "start": 50.1,
+        "end": 55.28,
+        "text": "Entonces, bueno, por eso es importante seguir un plan de alimentación que sea personalizado para cada uno."
+      }
+    ],
+    "srt": "1\n00:00:00,000 --> 00:00:03,600\nSe le pone proteína hasta el dentífrico, no hace tanta falta.\n\n2\n00:00:03,780 --> 00:00:07,380\nSe están haciendo cada vez más investigaciones, porque en principio, como decían,\n\n3\n00:00:07,480 --> 00:00:09,960\nbueno, mucha proteína, 1.6... No.\n\n4\n00:00:10,540 --> 00:00:14,200\nEn personas, seres humanos mortales, no deportistas,\n\n5\n00:00:14,300 --> 00:00:20,420\ncon 1.4 gramos de proteína por kilogramo de peso, 1.3, 1.4, estamos bárbaros, estamos súper bien.\n\n6\n00:00:20,600 --> 00:00:25,460\nPara bajar grasa, lo que más tenemos que tener en cuenta es justamente los alimentos fuente de grasa,\n\n7\n00:00:25,560 --> 00:00:27,100\nmantenerlos un poquito más abajo.\n\n8\n00:00:27,100 --> 00:00:28,800\nLe tenemos mucho miedo al carbohidrato.\n\n9\n00:00:29,020 --> 00:00:33,740\nY la realidad es que un gramo de carbohidrato y un gramo de proteína tienen cuatro calorías, es lo mismo.\n\n10\n00:00:33,860 --> 00:00:36,420\nAdemás sí comes mucha proteína, pero sin hidratos no construís músculo, ¿no?\n\n11\n00:00:36,420 --> 00:00:37,580\nNo construís masa muscular.\n\n12\n00:00:37,800 --> 00:00:39,740\nEse músculo va a ir a generar energía.\n\n13\n00:00:39,980 --> 00:00:41,320\nEntonces va a ir a ocupar el lugar del hidrato.\n\n14\n00:00:41,460 --> 00:00:47,140\nEntonces vos decís, estoy consumiendo prote, estoy entrenando, estoy comiendo bien, estoy comiendo, no sé, carne, huevo, legumbres.\n\n15\n00:00:47,240 --> 00:00:49,660\nY no, y te sale un poco al revés el tema.\n\n16\n00:00:50,100 --> 00:00:55,280\nEntonces, bueno, por eso es importante seguir un plan de alimentación que sea personalizado para cada uno.\n",
+    "input": "https://www.instagram.com/reel/DgyFkEbqDst/",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-15T21:48:29Z"
+  }
+]

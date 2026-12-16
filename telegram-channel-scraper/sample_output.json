@@ -1,0 +1,208 @@
+[
+  {
+    "channel": "durov",
+    "message_id": 584,
+    "url": "https://t.me/durov/584",
+    "date": "2026-12-09T19:30:05+00:00",
+    "text": "AI lets you build an app in minutes.\nBut Apple can still take months to approve it.\nThat review process won't survive the AI age.\n\nOn Telegram, you can launch and update Mini Apps instantly.\nUsers don't need to sign up. Monetization and viral mechanics are already built in.",
+    "text_html": "AI lets you build an app in minutes.<br>But Apple can still take months to approve it.<br>That review process won't survive the AI age.<br><br>On Telegram, you can launch and update Mini Apps instantly.<br>Users don't need to sign up. Monetization and viral mechanics are already built in.",
+    "views": 1040000,
+    "views_text": "1.04M",
+    "reactions": [
+      {
+        "type": "paid_stars",
+        "emoji": "⭐",
+        "custom_emoji_id": null,
+        "count": 8720
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5334575279731909928",
+        "count": 21100
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5399847211989246390",
+        "count": 8450
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5373223594484587136",
+        "count": 6460
+      }
+    ],
+    "reactions_total": 44730,
+    "media_type": "photo",
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/o2hFNyXIAWsmBnTDGe2y0IMogPoBeDZ1ZNn_r8i1CTJw0KWnNG92HU_bPx_pmrLj8Mm2ipAOxyN3nM4Hc4wmAKzaF3W5fi20dep9uo4aoXyrgsPC1cx1TixotJfQg4naqpnJ_lc4XgecEeFWnLp2K4b1aMM3Oe-F2InRgz4xl9hsyxEz_Y-V5yif8TIDoG_ba0X7nEcKrQkMuQKGjn9R9sFLZJIa6XKYNpzwIZneCacZtXORvRhd6cnJA-GOpfED68wul-4XXuyDQIlDIZmZVdbh5gqi18aNfaQJe-6zakDCYxIWiQOJQFOS6sersQzdoZieFVtyxolJTaDESsBE8Q.jpg",
+        "thumbnail_url": null,
+        "duration": null,
+        "title": null,
+        "file_size": null,
+        "performer": null
+      }
+    ],
+    "poll": null,
+    "link_preview": null,
+    "links": [],
+    "emails": [],
+    "hashtags": [],
+    "mentions": [],
+    "forwarded_from": null,
+    "forwarded_from_url": null,
+    "reply_to_url": null,
+    "reply_to_text": null,
+    "author_signature": "Pavel Durov",
+    "edited": true,
+    "channel_title": "Pavel Durov",
+    "channel_subscribers": 9704778,
+    "channel_verified": true,
+    "channel_description": "Founder/CEO/Owner of Telegram.\n\nFounder of TON/Gram.\n\nHalf-part troll.",
+    "channel_photo_url": "https://cdn4.telesco.pe/file/vQhG6DRJzXraFns-k35QQqVvjM0EE1tGiovBhF81DFY1eZ-4iZfm7caKTE3PPk3OB6Vlzmr6-3boJCuXZpf6Omtosiq0qcpKuU1SiEO5F1XHHbM1LeYXAoSSBoIARkHwWRSfvOOjY1W3xAS5Fb-FmUnpVDIc_q5or2EHRha_uwodMXliGdMMEJEmEGBeouXX-S-A_O-Zsi_9NmePgcifdXJoTJ3qKZoRqSdqmBz3IUKwimrXU0cfzAIhuCDMCVTScUEc6P0Wc_ApwaXI2I0mFUKSF60od0z3QYnSRAZQyEiH8n4j9UHZcOeN-bBjOna73fK-Sxr1e4G8S488kAl4dw.jpg",
+    "input": "durov",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-15T21:15:44Z"
+  },
+  {
+    "channel": "durov",
+    "message_id": 583,
+    "url": "https://t.me/durov/583",
+    "date": "2026-12-08T15:54:31+00:00",
+    "text": "Locked out of your Telegram account?\n\nWe’ve set up a recovery page to help you get back in:\n\nhttps://telegram.org/restore\n\nMy DMs can finally retire from account recovery. 😌",
+    "text_html": "Locked out of your Telegram account?<br><br>We’ve set up a recovery page to help you get back in:<br><br><a href=\"https://telegram.org/restore\">https://telegram.org/restore</a><br><br>My DMs can finally retire from account recovery. 😌",
+    "views": 1360000,
+    "views_text": "1.36M",
+    "reactions": [
+      {
+        "type": "paid_stars",
+        "emoji": "⭐",
+        "custom_emoji_id": null,
+        "count": 3700
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5334575279731909928",
+        "count": 22000
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5399847211989246390",
+        "count": 8290
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5373223594484587136",
+        "count": 6580
+      }
+    ],
+    "reactions_total": 40570,
+    "media_type": null,
+    "media": [],
+    "poll": null,
+    "link_preview": {
+      "url": "https://telegram.org/restore",
+      "site_name": "Telegram",
+      "title": "Telegram Support",
+      "description": "Recover access to your Telegram account.",
+      "image_url": "https://cdn4.telesco.pe/file/VdpYdJrZ-orjLIZrGWhlcVYOXBR6XjHR-qH_Tn4BqbsqT5N4cP0NPoYpKrTESff8YP9qW9LolQKWyVwgnqNuKcpG0Ndz3JTWsaftD3tAwhDDWvxRiecBHHPTCKyJcXgcbinuTPfhXOko8QVrKtCTJi3HZ6yFdlRzOWOK47yDyXy61tTtNN_J7mU9mlU04wN2Fnvtm2eIqbIFLmvjow9yW_SrUtrkI8QLuukJ4Pcd0DG5E8SZO0DRNiTtQjr3SaTwbncbvcKfA-G_e8tVx43guhRbai6s_cAYc2RR8-MzMQMKSmoWuIseui5bO2CqlOmKoJTr0h4k3I0dK1E300v5gw.jpg"
+    },
+    "links": [
+      "https://telegram.org/restore"
+    ],
+    "emails": [],
+    "hashtags": [],
+    "mentions": [],
+    "forwarded_from": null,
+    "forwarded_from_url": null,
+    "reply_to_url": null,
+    "reply_to_text": null,
+    "author_signature": "Pavel Durov",
+    "edited": false,
+    "channel_title": "Pavel Durov",
+    "channel_subscribers": 9704778,
+    "channel_verified": true,
+    "channel_description": "Founder/CEO/Owner of Telegram.\n\nFounder of TON/Gram.\n\nHalf-part troll.",
+    "channel_photo_url": "https://cdn4.telesco.pe/file/vQhG6DRJzXraFns-k35QQqVvjM0EE1tGiovBhF81DFY1eZ-4iZfm7caKTE3PPk3OB6Vlzmr6-3boJCuXZpf6Omtosiq0qcpKuU1SiEO5F1XHHbM1LeYXAoSSBoIARkHwWRSfvOOjY1W3xAS5Fb-FmUnpVDIc_q5or2EHRha_uwodMXliGdMMEJEmEGBeouXX-S-A_O-Zsi_9NmePgcifdXJoTJ3qKZoRqSdqmBz3IUKwimrXU0cfzAIhuCDMCVTScUEc6P0Wc_ApwaXI2I0mFUKSF60od0z3QYnSRAZQyEiH8n4j9UHZcOeN-bBjOna73fK-Sxr1e4G8S488kAl4dw.jpg",
+    "input": "durov",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-15T21:15:44Z"
+  },
+  {
+    "channel": "durov",
+    "message_id": 582,
+    "url": "https://t.me/durov/582",
+    "date": "2026-12-07T16:49:16+00:00",
+    "text": "🎅🏼 Believing in the “independent press\" is like believing in Santa: someone else is paying, and the magic lasts only until you ask who pays.\n\nSanta’s still better than the \"independent press\":\n\n🤡 Only fools you once a year\n🆓 Doesn’t charge for his bullshit\n🎁 Delivers",
+    "text_html": "🎅🏼 Believing in the “independent press\" is like believing in Santa: someone else is paying, and the magic lasts only until you ask <a href=\"https://t.me/police_frequency/189922\">who pays</a>.<br><br>Santa’s still better than the \"independent press\":<br><br><tg-emoji emoji-id=\"5388597069143357073\">🤡</tg-emoji> Only fools you once a year<br>🆓 Doesn’t charge for his bullshit<br>🎁 Delivers",
+    "views": 1350000,
+    "views_text": "1.35M",
+    "reactions": [
+      {
+        "type": "paid_stars",
+        "emoji": "⭐",
+        "custom_emoji_id": null,
+        "count": 2870
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5399847211989246390",
+        "count": 15800
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5373223594484587136",
+        "count": 5430
+      },
+      {
+        "type": "custom_emoji",
+        "emoji": null,
+        "custom_emoji_id": "5334575279731909928",
+        "count": 4650
+      }
+    ],
+    "reactions_total": 28750,
+    "media_type": null,
+    "media": [],
+    "poll": null,
+    "link_preview": {
+      "url": "https://t.me/police_frequency/189922",
+      "site_name": "Telegram",
+      "title": "Police frequency",
+      "description": "WOW 🚨 The Gates Foundation pays to run an ENTIRE SECTION of The Guardian, directly involved in pushing USAID and targeting Elon Musk\n\nBill Gates has paid off The Guardian with OVER $17 MILLION DOLLARS\n\nThe Bill Gates funded section ran at least 21 stories…",
+      "image_url": null
+    },
+    "links": [
+      "https://t.me/police_frequency/189922"
+    ],
+    "emails": [],
+    "hashtags": [],
+    "mentions": [],
+    "forwarded_from": null,
+    "forwarded_from_url": null,
+    "reply_to_url": null,
+    "reply_to_text": null,
+    "author_signature": "Pavel Durov",
+    "edited": true,
+    "channel_title": "Pavel Durov",
+    "channel_subscribers": 9704778,
+    "channel_verified": true,
+    "channel_description": "Founder/CEO/Owner of Telegram.\n\nFounder of TON/Gram.\n\nHalf-part troll.",
+    "channel_photo_url": "https://cdn4.telesco.pe/file/vQhG6DRJzXraFns-k35QQqVvjM0EE1tGiovBhF81DFY1eZ-4iZfm7caKTE3PPk3OB6Vlzmr6-3boJCuXZpf6Omtosiq0qcpKuU1SiEO5F1XHHbM1LeYXAoSSBoIARkHwWRSfvOOjY1W3xAS5Fb-FmUnpVDIc_q5or2EHRha_uwodMXliGdMMEJEmEGBeouXX-S-A_O-Zsi_9NmePgcifdXJoTJ3qKZoRqSdqmBz3IUKwimrXU0cfzAIhuCDMCVTScUEc6P0Wc_ApwaXI2I0mFUKSF60od0z3QYnSRAZQyEiH8n4j9UHZcOeN-bBjOna73fK-Sxr1e4G8S488kAl4dw.jpg",
+    "input": "durov",
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-15T21:15:44Z"
+  }
+]

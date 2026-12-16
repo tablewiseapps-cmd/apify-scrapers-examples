@@ -1,0 +1,199 @@
+[
+  {
+    "platform": "youtube",
+    "username": "Pvolvefitness",
+    "name": "Pvolve",
+    "followers": 71100,
+    "profile_url": "https://www.youtube.com/@Pvolvefitness",
+    "email": "partnerships@pvolve.com",
+    "email_type": "own_domain",
+    "emails": [
+      "partnerships@pvolve.com"
+    ],
+    "email_sources": [
+      {
+        "email": "partnerships@pvolve.com",
+        "source": "website",
+        "found_on": "https://www.pvolve.com/pages/contact",
+        "proof": "the website links back to this creator's youtube account"
+      }
+    ],
+    "other_emails": [
+      {
+        "email": "help@pvolve.com",
+        "type": "support",
+        "found_on": "https://www.pvolve.com/pages/contact"
+      }
+    ],
+    "has_hidden_email": true,
+    "phones": [],
+    "bio_links": [
+      "https://www.pvolve.com/?utm_source=youtube&utm_medium=social-media&utm_campaign=homepage"
+    ],
+    "bio": "Sculpt, strengthen and restore your body with the Pvolve Method, a low-impact workout that incorporates resistance equipment for incredible results. Using functional exercises, Pvolve is a uniquely effective, full-body workout like no other. \nPvolve is perfect for any level from beginner to advanced and offers a variety of class types, including Strength & Sculpt, Cardio Burn, Recovery, Progressive Weight Training, Meditation, Movement Therapy (a unique solutions-based category created with advice from members of our Clinical Advisory Board), and Women’s Wellness (pre/post-natal, cycle-based, pelvic floor, and menopause). Select from workouts featuring no equipment, basic equipment (like Gliders and light hand weights), or, to experience the maximum body-shaping benefits of our Method, try our specialized, one-of-a-kind tools like our P.ball, P.3 Trainer, and P.band.\nHead to pvolve.com to experience our full class offering and sign up for a Pvolve membership.\n",
+    "platform_id": "UCX5Zo0YWJA2SaHgREpbgjIQ",
+    "input": "https://www.youtube.com/@Pvolvefitness",
+    "search_query": null,
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-16T19:49:20Z"
+  },
+  {
+    "platform": "instagram",
+    "username": "europeanspaceagency",
+    "name": "ESA - European Space Agency",
+    "followers": 3439195,
+    "profile_url": "https://www.instagram.com/europeanspaceagency/",
+    "email": "media@esa.int",
+    "email_type": "other_domain",
+    "emails": [
+      "media@esa.int",
+      "commppdp@esa.int",
+      "spaceinimages@esa.int"
+    ],
+    "email_sources": [
+      {
+        "email": "media@esa.int",
+        "source": "website",
+        "found_on": "https://www.esa.int/news-media/media/contacts",
+        "proof": "the website links back to this creator's instagram account"
+      },
+      {
+        "email": "commppdp@esa.int",
+        "source": "website",
+        "found_on": "https://www.esa.int/privacy-notice",
+        "proof": "the website links back to this creator's instagram account"
+      },
+      {
+        "email": "spaceinimages@esa.int",
+        "source": "website",
+        "found_on": "https://www.esa.int/news-media/media/contacts",
+        "proof": "the website links back to this creator's instagram account"
+      }
+    ],
+    "other_emails": [
+      {
+        "email": "dpo@esa.int",
+        "type": "support",
+        "found_on": "https://www.esa.int/privacy-notice"
+      }
+    ],
+    "has_hidden_email": null,
+    "phones": [],
+    "bio_links": [
+      "https://www.esa.int/privacy-notice",
+      "https://www.esa.int/About_Us/Corporate_news/ESA_facts",
+      "https://www.esa.int/About_Us/Corporate_news/Member_States_Cooperating_States",
+      "https://www.esa.int/About_Us/Careers_at_ESA",
+      "https://education.esa.int/"
+    ],
+    "bio": "Elevating the future of Europe \nSpace is our middle name 🪐\n🌍 @ESA_Earth",
+    "platform_id": "1387463011",
+    "input": "https://www.instagram.com/europeanspaceagency/",
+    "search_query": null,
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-16T19:49:22Z"
+  },
+  {
+    "platform": "tiktok",
+    "username": "crocs",
+    "name": "Crocs",
+    "followers": 3314893,
+    "profile_url": "https://www.tiktok.com/@crocs",
+    "email": "collabs@crocs.com",
+    "email_type": "own_domain",
+    "emails": [
+      "collabs@crocs.com"
+    ],
+    "email_sources": [
+      {
+        "email": "collabs@crocs.com",
+        "source": "website",
+        "found_on": "https://www.crocs.com/c/gift-guide",
+        "proof": "the website links back to this creator's tiktok account"
+      }
+    ],
+    "other_emails": [],
+    "has_hidden_email": null,
+    "phones": [
+      "+18663063179"
+    ],
+    "bio_links": [
+      "https://crocs.shoes/gift-guide"
+    ],
+    "bio": "everyone say hi to @Niles",
+    "platform_id": "6708781875098338309",
+    "input": "https://www.tiktok.com/@crocs",
+    "search_query": null,
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-16T19:49:21Z"
+  },
+  {
+    "platform": "tiktok",
+    "username": "premierleague",
+    "name": "Premier League",
+    "followers": 28393554,
+    "profile_url": "https://www.tiktok.com/@premierleague",
+    "email": "info@premierleague.com",
+    "email_type": "own_domain",
+    "emails": [
+      "info@premierleague.com",
+      "partnerships@premierleague.com"
+    ],
+    "email_sources": [
+      {
+        "email": "info@premierleague.com",
+        "source": "website",
+        "found_on": "https://www.premierleague.com/en/about/faq/contact-us",
+        "proof": "the website links back to this creator's tiktok account"
+      },
+      {
+        "email": "partnerships@premierleague.com",
+        "source": "website",
+        "found_on": "https://www.premierleague.com/en/about/faq/contact-us",
+        "proof": "the website links back to this creator's tiktok account"
+      }
+    ],
+    "other_emails": [
+      {
+        "email": "support@plplus.premierleague.com",
+        "type": "support",
+        "found_on": "https://www.premierleague.com/en/about/faq/contact-us"
+      },
+      {
+        "email": "app@premierleague.com",
+        "type": "support",
+        "found_on": "https://www.premierleague.com/en/about/faq/contact-us"
+      },
+      {
+        "email": "emailunsubscribe@premierleague.com",
+        "type": "support",
+        "found_on": "https://www.premierleague.com/en/about/faq/contact-us"
+      },
+      {
+        "email": "supporters@premierleague.com",
+        "type": "support",
+        "found_on": "https://www.premierleague.com/en/about/faq/contact-us"
+      },
+      {
+        "email": "fpl@ismgames.com",
+        "type": "unconfirmed",
+        "found_on": "https://www.premierleague.com/en/about/faq/contact-us"
+      }
+    ],
+    "has_hidden_email": null,
+    "phones": [],
+    "bio_links": [
+      "https://premierleague.com"
+    ],
+    "bio": "The official account of the Premier League 📲",
+    "platform_id": "6744015845209916421",
+    "input": "https://www.tiktok.com/@premierleague",
+    "search_query": null,
+    "status": "ok",
+    "status_message": null,
+    "scraped_at": "2026-12-16T19:49:20Z"
+  }
+]

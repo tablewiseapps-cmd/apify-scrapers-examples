@@ -1,7 +1,7 @@
 // Similarweb Scraper & API: Similarweb monthly visits, rank, traffic sources and AI chatbot traffic for a list of domains, without a Similarweb account.
 //
 // Actor: https://apify.com/tablewise/similarweb-traffic-scraper
-// Pricing: $2 per 1,000 domains with data, plus $0.0005 per run.
+// Pricing: $1 per 1,000 domains with data, plus $0.0005 per run.
 //
 //   npm install                          (once, in the examples folder)
 //   export APIFY_TOKEN=<your token>      (PowerShell: $env:APIFY_TOKEN = "<your token>")

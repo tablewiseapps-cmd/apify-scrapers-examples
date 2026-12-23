@@ -1,7 +1,7 @@
 """Amazon Best Sellers Scraper: The top 100 of any Amazon.com Best Sellers or Hot New Releases list, and of its subcategories if you want: rank, ASIN, title, price, rating, review count, author or brand.
 
 Actor: https://apify.com/tablewise/amazon-bestsellers-scraper
-Pricing: $5 per 1,000 products, plus $0.0005 per run.
+Pricing: $1 per 1,000 products, plus $0.0005 per run.
 
     pip install -r ../../requirements.txt
     export APIFY_TOKEN=<your token>    # PowerShell: $env:APIFY_TOKEN = "<your token>"

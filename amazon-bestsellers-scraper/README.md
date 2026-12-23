@@ -5,7 +5,7 @@ The top 100 of any Amazon.com Best Sellers or Hot New Releases list, and of its 
 **Use it for:** Track category rankings on a schedule, spot rising products and research a niche before you sell in it.
 
 - Actor page: [apify.com/tablewise/amazon-bestsellers-scraper](https://apify.com/tablewise/amazon-bestsellers-scraper)
-- Pricing: $5 per 1,000 products, plus $0.0005 per run. Lists that fail or come back empty return a status row and are free. Both examples cap a run at
+- Pricing: $1 per 1,000 products, plus $0.0005 per run. Lists that fail or come back empty return a status row and are free. Both examples cap a run at
   $1 with `max_total_charge_usd` / `maxTotalChargeUsd`.
 
 ## Run the example

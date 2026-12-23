@@ -1,7 +1,7 @@
-"""Google Trends Scraper: Google Trends interest over time, by region and related queries for any keyword, or for up to 5 keywords compared, in any country and time range.
+"""Google Trends Scraper: Google Trends interest over time, by region and related queries for any keyword, or for up to 25 keywords compared, in any country and time range. Plus what is trending now in any country.
 
 Actor: https://apify.com/tablewise/google-trends-scraper
-Pricing: $5 per 1,000 searches, plus $0.0005 per run.
+Pricing: $1.50 per 1,000 searches, plus $0.0005 per run.
 
     pip install -r ../../requirements.txt
     export APIFY_TOKEN=<your token>    # PowerShell: $env:APIFY_TOKEN = "<your token>"
@@ -34,7 +34,6 @@ for item in items:
         print(f"{item.get('input')}: {item.get('status')} ({item.get('status_message')})")
         continue
     latest = ", ".join(f"{term} {value}" for term, value in item["timeline"][-1]["values"].items())
-    # Google gives averages only when you compare terms.
     averages = ", ".join(f"{term} {value}" for term, value in (item["averages"] or {}).items()) or "-"
     print(f"{' vs '.join(item['terms'])} | {item['geo']} | {item['time_range_resolved']} | latest: {latest} | average: {averages}")
 

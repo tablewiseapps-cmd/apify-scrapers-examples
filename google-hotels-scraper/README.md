@@ -47,7 +47,7 @@ Both print one line per result and save every row to `output.json`.
 | `check_in_date`, `nights` | the dates priced (30 days from today unless you set `checkInDate`) |
 | `price_per_night`, `total_with_taxes`, `currency` | prices |
 | `deal` | Google's deal label, when there is one |
-| `booking_sites` | price per booking site, with `includeBookingSitePrices: true` |
+| `prices_by_provider` | price per booking site, with `includeBookingSitePrices: true` |
 
 `sample_output.json` has real rows from a run of this example. The Actor
 page lists every input option and output field.
